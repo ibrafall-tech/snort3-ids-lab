@@ -1,0 +1,9 @@
+# Seule modification apportée à /usr/local/etc/snort/snort.lua
+# (sauvegarde préalable : sudo cp snort.lua snort.lua.bak)
+
+-HOME_NET = 'any'
++HOME_NET = '10.10.10.0/24'
+ EXTERNAL_NET = 'any'
+
+# Commande utilisée :
+#   sudo sed -i "s|^HOME_NET = 'any'|HOME_NET = '10.10.10.0/24'|" snort.lua
